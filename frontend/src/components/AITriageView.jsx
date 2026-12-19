@@ -314,7 +314,7 @@ export default function AITriageView({ patients, doctors, onRefresh, addToast })
   }
 
   return (
-    <div className="max-w-4xl mx-auto flex flex-col h-[calc(100vh-14rem)] min-h-[540px] rounded-3xl border border-[#D6E3EC] dark:border-[#243447] bg-white dark:bg-[#162130] overflow-hidden">
+    <div className="max-w-4xl mx-auto flex flex-col h-[calc(100dvh-10.5rem)] md:h-[calc(100vh-14rem)] min-h-[420px] rounded-2xl sm:rounded-3xl border border-[#D6E3EC] dark:border-[#243447] bg-white dark:bg-[#162130] overflow-hidden">
       {/* Chat Header */}
       <div className="px-5 py-3.5 border-b border-[#D6E3EC] dark:border-[#243447] bg-[#F2F7FA] dark:bg-[#111B29] flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5">

@@ -94,7 +94,7 @@ export default function OverviewDashboard({
       )}
 
       {/* Top Smooth 1080p Fast-Start Video Banner */}
-      <div className="rounded-3xl overflow-hidden border border-[#D6E3EC] dark:border-[#243447] bg-[#F2F7FA] dark:bg-[#162130]">
+      <div className="rounded-2xl sm:rounded-3xl overflow-hidden border border-[#D6E3EC] dark:border-[#243447] bg-[#F2F7FA] dark:bg-[#162130]">
         <video
           src="/images/top-banner-opt.mp4?v=2"
           poster="/images/poster-hd.jpg"
@@ -109,14 +109,14 @@ export default function OverviewDashboard({
       </div>
 
       {/* Hero Section (Symmetrical Centered Entry) */}
-      <section className="space-y-6">
-        <div className="text-center space-y-2.5 max-w-3xl mx-auto pt-2">
+      <section className="space-y-5 sm:space-y-6">
+        <div className="text-center space-y-2 max-w-3xl mx-auto pt-1 sm:pt-2">
           <p className="text-xs sm:text-sm font-semibold text-[#4A607A] dark:text-[#9BB0C7]">
             Clinical care begins here
           </p>
-          <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.1] text-[#1B365D] dark:text-[#ECF3F8]">
+          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.12] text-[#1B365D] dark:text-[#ECF3F8]">
             Coordinate patients, doctors,
-            <br />
+            <br className="hidden sm:inline" />{" "}
             and care at <span className="text-[#2582A1] dark:text-[#4EA8C7]">CarePortal.</span>
           </h1>
         </div>
@@ -137,37 +137,39 @@ export default function OverviewDashboard({
 
             <form
               onSubmit={handleWhatbytesSubmit}
-              className="rounded-full bg-[#F2F7FA] dark:bg-[#162130] border border-[#D6E3EC] dark:border-[#243447] focus-within:border-[#2582A1] focus-within:ring-2 focus-within:ring-[#2582A1]/40 p-1.5 pl-4 flex items-center gap-2 transition-colors"
+              className="rounded-2xl sm:rounded-full bg-[#F2F7FA] dark:bg-[#162130] border border-[#D6E3EC] dark:border-[#243447] focus-within:border-[#2582A1] focus-within:ring-2 focus-within:ring-[#2582A1]/40 p-2 sm:p-1.5 sm:pl-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-2 transition-colors"
             >
-              <Search className="w-4 h-4 text-[#2582A1] dark:text-[#4EA8C7] shrink-0" aria-hidden="true" />
-              <label htmlFor="whatbytes-ai-search" className="sr-only">
-                Ask Bytes ai to search your database or answer a question
-              </label>
-              <input
-                id="whatbytes-ai-search"
-                type="text"
-                value={aiQuery}
-                onChange={(e) => setAiQuery(e.target.value)}
-                placeholder="Search patients, doctors, or ask a clinical question"
-                className="flex-1 bg-transparent text-base sm:text-sm text-[#132238] dark:text-[#ECF3F8] placeholder:text-[#5D7A96] py-2 focus:outline-none!"
-              />
-              {aiResults && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setAiResults(null);
-                    setAiQuery("");
-                  }}
-                  className="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-full text-[#4A607A] hover:bg-black/5 dark:hover:bg-white/10 cursor-pointer"
-                  aria-label="Clear Whatbytes AI results"
-                >
-                  <X className="w-4 h-4" />
-                </button>
-              )}
+              <div className="flex items-center gap-2 flex-1 min-w-0 px-2 sm:px-0">
+                <Search className="w-4 h-4 text-[#2582A1] dark:text-[#4EA8C7] shrink-0" aria-hidden="true" />
+                <label htmlFor="whatbytes-ai-search" className="sr-only">
+                  Ask Bytes ai to search your database or answer a question
+                </label>
+                <input
+                  id="whatbytes-ai-search"
+                  type="text"
+                  value={aiQuery}
+                  onChange={(e) => setAiQuery(e.target.value)}
+                  placeholder="Search patients, doctors, or ask a clinical question"
+                  className="flex-1 min-w-0 bg-transparent text-base sm:text-sm text-[#132238] dark:text-[#ECF3F8] placeholder:text-[#5D7A96] py-2 focus:outline-none!"
+                />
+                {aiResults && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setAiResults(null);
+                      setAiQuery("");
+                    }}
+                    className="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-full text-[#4A607A] hover:bg-black/5 dark:hover:bg-white/10 cursor-pointer shrink-0"
+                    aria-label="Clear Bytes ai results"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                )}
+              </div>
               <button
                 type="submit"
                 disabled={aiSearching || aiQuery.trim().length < 2}
-                className="min-h-[40px] rounded-full bg-[#1B365D] hover:bg-[#142947] dark:bg-[#2582A1] dark:hover:bg-[#1D6A85] disabled:opacity-50 text-white text-xs font-semibold px-5 py-2 transition-colors cursor-pointer shrink-0"
+                className="min-h-[42px] sm:min-h-[40px] rounded-xl sm:rounded-full bg-[#1B365D] hover:bg-[#142947] dark:bg-[#2582A1] dark:hover:bg-[#1D6A85] disabled:opacity-50 text-white text-xs font-semibold px-5 py-2 transition-colors cursor-pointer shrink-0"
               >
                 {aiSearching ? "Thinking..." : "Ask Bytes ai"}
               </button>

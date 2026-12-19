@@ -315,7 +315,7 @@ export default function PatientsView({ patients, doctors, onRefresh, addToast })
           aria-labelledby="patient-form-title"
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
         >
-          <div className="w-full max-w-lg rounded-3xl bg-white dark:bg-[#162130] border border-[#D6E3EC] dark:border-[#243447] shadow-2xl overflow-hidden">
+          <div className="w-full max-w-lg rounded-3xl bg-white dark:bg-[#162130] border border-[#D6E3EC] dark:border-[#243447] shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
             <div className="flex items-center justify-between px-6 py-4 border-b border-[#D6E3EC] dark:border-[#243447] bg-[#F2F7FA] dark:bg-[#111B29]">
               <h2 id="patient-form-title" className="text-lg font-extrabold text-[#1B365D] dark:text-[#ECF3F8]">
                 {editingPatient ? "Edit Patient Record" : "Add New Patient"}
@@ -329,7 +329,7 @@ export default function PatientsView({ patients, doctors, onRefresh, addToast })
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <form onSubmit={handleSubmit} className="p-6 space-y-4">
+            <form onSubmit={handleSubmit} className="p-5 sm:p-6 space-y-4 overflow-y-auto">
               <div className="grid sm:grid-cols-2 gap-3">
                 <div className="sm:col-span-2">
                   <label htmlFor="p-name" className="block text-xs font-semibold mb-1">Full Name *</label>

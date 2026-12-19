@@ -35,29 +35,30 @@ export default function Layout({
   return (
     <div className="min-h-screen flex flex-col bg-white dark:bg-[#0D1520] text-[#132238] dark:text-[#ECF3F8] transition-colors">
       {/* Top Bar */}
-      <header className="no-print sticky top-0 z-40 h-16 border-b border-[#D6E3EC] dark:border-[#243447] bg-white/95 dark:bg-[#0D1520]/95 backdrop-blur-sm px-4 lg:px-8 flex items-center justify-between">
-        <div className="flex items-center gap-3" data-tour="brand">
+      <header className="no-print sticky top-0 z-40 h-14 sm:h-16 border-b border-[#D6E3EC] dark:border-[#243447] bg-white/95 dark:bg-[#0D1520]/95 backdrop-blur-sm px-3 sm:px-4 lg:px-8 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2 shrink-0" data-tour="brand">
           <button
             type="button"
             onClick={() => onTabChange("overview")}
-            className="flex items-center gap-2.5 min-h-[44px] cursor-pointer"
+            className="flex items-center gap-2 min-h-[40px] cursor-pointer"
           >
             <img
               src="/images/logo.jpg"
               alt="CarePortal logo"
-              className="w-9 h-9 rounded-xl object-cover border border-[#D6E3EC] dark:border-[#243447]"
+              className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl object-cover border border-[#D6E3EC] dark:border-[#243447]"
             />
-            <span className="font-extrabold text-lg tracking-tight text-[#1B365D] dark:text-[#ECF3F8]">
+            <span className="font-extrabold text-base sm:text-lg tracking-tight text-[#1B365D] dark:text-[#ECF3F8]">
               Care<span className="text-[#2582A1] dark:text-[#4EA8C7]">Portal</span>
             </span>
           </button>
         </div>
 
-        <div className="flex items-center gap-2.5" data-tour="auth-controls">
+        <div className="flex items-center gap-1.5 sm:gap-2.5" data-tour="auth-controls">
           <button
             type="button"
             onClick={onStartTour}
-            className={`inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold px-3.5 py-2 rounded-full border transition-colors cursor-pointer ${
+            aria-label="Quick Tour"
+            className={`inline-flex items-center gap-1.5 min-h-[38px] sm:min-h-[40px] text-xs font-semibold px-2.5 sm:px-3.5 py-2 rounded-full border transition-colors cursor-pointer ${
               tourHighlighted
                 ? "bg-[#2582A1] text-white border-[#2582A1] ring-4 ring-[#2582A1]/30 animate-pulse"
                 : "text-[#2582A1] dark:text-[#4EA8C7] hover:bg-[#F2F7FA] dark:hover:bg-[#162130] border-[#D6E3EC] dark:border-[#243447]"
@@ -70,7 +71,7 @@ export default function Layout({
           <button
             type="button"
             onClick={onToggleDark}
-            className="inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#1B365D] dark:text-[#ECF3F8] hover:bg-[#F2F7FA] dark:hover:bg-[#162130] px-3.5 py-2 rounded-full border border-transparent hover:border-[#D6E3EC] dark:hover:border-[#243447] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 min-h-[38px] sm:min-h-[40px] text-xs font-semibold text-[#1B365D] dark:text-[#ECF3F8] hover:bg-[#F2F7FA] dark:hover:bg-[#162130] px-2.5 sm:px-3.5 py-2 rounded-full border border-transparent hover:border-[#D6E3EC] dark:hover:border-[#243447] transition-colors cursor-pointer"
             aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
           >
             {darkMode ? (
@@ -82,7 +83,7 @@ export default function Layout({
           </button>
 
           {user ? (
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1.5 sm:gap-2">
               <div className="hidden md:flex items-center gap-2 rounded-full bg-[#F2F7FA] dark:bg-[#162130] border border-[#D6E3EC] dark:border-[#243447] pl-2 pr-3.5 py-1.5">
                 <div className="w-6 h-6 rounded-full bg-[#1B365D] text-white text-xs font-bold flex items-center justify-center">
                   {user.name?.charAt(0).toUpperCase() || "U"}
@@ -92,17 +93,17 @@ export default function Layout({
               <button
                 type="button"
                 onClick={onLogout}
-                className="inline-flex items-center gap-1.5 min-h-[40px] rounded-full bg-[#2582A1] hover:bg-[#1D6A85] text-white text-xs font-semibold px-4 py-2 transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1.5 min-h-[38px] sm:min-h-[40px] rounded-full bg-[#2582A1] hover:bg-[#1D6A85] text-white text-xs font-semibold px-3 sm:px-4 py-2 transition-colors cursor-pointer"
               >
                 <LogOut className="w-3.5 h-3.5" aria-hidden="true" />
-                <span>Log out</span>
+                <span className="hidden xs:inline sm:inline">Log out</span>
               </button>
             </div>
           ) : (
             <button
               type="button"
               onClick={() => onOpenAuth("login")}
-              className="min-h-[40px] rounded-full bg-[#2582A1] hover:bg-[#1D6A85] text-white text-xs font-semibold px-5 py-2 transition-colors cursor-pointer"
+              className="min-h-[38px] sm:min-h-[40px] rounded-full bg-[#2582A1] hover:bg-[#1D6A85] text-white text-xs font-semibold px-4 sm:px-5 py-2 transition-colors cursor-pointer"
             >
               Log in
             </button>
@@ -150,11 +151,11 @@ export default function Layout({
 
         {/* Main Content Area */}
         <div className="flex-1 flex flex-col min-w-0">
-          {/* Secondary Horizontal Sub-Nav */}
+          {/* Secondary Horizontal Sub-Nav (Desktop & Tablet) */}
           <nav
             data-tour="nav-tabs"
             aria-label="Section tabs"
-            className="no-print border-b border-[#D6E3EC] dark:border-[#243447] px-4 lg:px-10 py-2.5 flex items-center gap-2 overflow-x-auto bg-white dark:bg-[#0D1520]"
+            className="no-print hidden md:flex border-b border-[#D6E3EC] dark:border-[#243447] px-4 lg:px-10 py-2.5 items-center gap-2 overflow-x-auto bg-white dark:bg-[#0D1520]"
           >
             <span className="font-bold text-sm mr-3 shrink-0 text-[#1B365D] dark:text-[#ECF3F8]">
               Clinic Hub
@@ -179,10 +180,10 @@ export default function Layout({
             })}
           </nav>
 
-          <main className="flex-1 px-4 lg:px-10 py-8 max-w-6xl w-full mx-auto">{children}</main>
+          <main className="flex-1 px-4 lg:px-10 py-6 sm:py-8 pb-24 md:pb-8 max-w-6xl w-full mx-auto">{children}</main>
 
           {/* Footer */}
-          <footer className="no-print mt-12 border-t border-[#D6E3EC] dark:border-[#243447] bg-[#F2F7FA] dark:bg-[#111B29] px-4 lg:px-10 py-10">
+          <footer className="no-print mt-12 mb-16 md:mb-0 border-t border-[#D6E3EC] dark:border-[#243447] bg-[#F2F7FA] dark:bg-[#111B29] px-4 lg:px-10 py-10">
             <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-8 text-xs text-[#4A607A] dark:text-[#9BB0C7]">
               <div>
                 <p className="font-extrabold text-sm text-[#1B365D] dark:text-[#ECF3F8] mb-2">
@@ -231,6 +232,33 @@ export default function Layout({
           </footer>
         </div>
       </div>
+
+      {/* Mobile Bottom Tab Bar */}
+      <nav
+        aria-label="Mobile navigation"
+        className="no-print md:hidden fixed bottom-0 inset-x-0 z-40 border-t border-[#D6E3EC] dark:border-[#243447] bg-white/95 dark:bg-[#0D1520]/95 backdrop-blur-sm px-2 py-1.5 grid grid-cols-5 gap-1"
+      >
+        {NAV_ITEMS.map((item) => {
+          const Icon = item.icon;
+          const active = activeTab === item.id;
+          return (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => onTabChange(item.id)}
+              aria-current={active ? "page" : undefined}
+              className={`min-h-[48px] rounded-xl flex flex-col items-center justify-center gap-1 transition-colors cursor-pointer ${
+                active
+                  ? "bg-[#F2F7FA] dark:bg-[#162130] text-[#2582A1] dark:text-[#4EA8C7] font-bold"
+                  : "text-[#4A607A] dark:text-[#9BB0C7]"
+              }`}
+            >
+              <Icon className="w-4 h-4" aria-hidden="true" />
+              <span className="text-[10px] leading-none">{item.label}</span>
+            </button>
+          );
+        })}
+      </nav>
     </div>
   );
 }

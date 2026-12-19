@@ -150,7 +150,7 @@ export default function ProductTour({ open, onClose }) {
       )}
 
       {/* Big Cinema-Style Subtitle + Minimal Controls */}
-      <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] max-w-2xl pointer-events-auto space-y-3">
+      <div className="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-1.5rem)] max-w-2xl pointer-events-auto space-y-3">
         <div
           role="dialog"
           aria-modal="true"
