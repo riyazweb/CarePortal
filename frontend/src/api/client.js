@@ -1,4 +1,9 @@
-const API_ORIGIN = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
+const rawOrigin = (import.meta.env.VITE_API_BASE_URL || "").trim().replace(/\/$/, "");
+const API_ORIGIN = rawOrigin
+  ? rawOrigin.startsWith("http://") || rawOrigin.startsWith("https://")
+    ? rawOrigin
+    : `https://${rawOrigin}`
+  : "";
 const API_BASE = `${API_ORIGIN}/api`;
 
 export function getStoredAuth() {

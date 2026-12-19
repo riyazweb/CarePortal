@@ -41,4 +41,4 @@ services:
         fromService:
           type: web
           name: careportal-api
-          property: url
+          property: host
