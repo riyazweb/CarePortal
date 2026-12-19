@@ -82,6 +82,36 @@ A simple, secure Healthcare Backend and Web App built with **Django**, **Django 
 
 ---
 
+## 🔌 API Endpoints
+
+> Add `Authorization: Bearer <access_token>` header on all protected endpoints.
+
+### 1. 🔐 Authentication
+- `POST /api/auth/register/` — Create account (`name`, `email`, `password`)
+- `POST /api/auth/login/` — Sign in and get JWT `access` & `refresh` tokens
+
+### 2. 🧑‍⚕️ Patients *(Only Your Own Patients)*
+- `POST /api/patients/` — Add a new patient
+- `GET /api/patients/` — List your patients (paginated)
+- `GET /api/patients/<id>/` — View one patient
+- `PUT /api/patients/<id>/` — Update patient details
+- `DELETE /api/patients/<id>/` — Delete patient
+
+### 3. 🩺 Doctors *(484 Seeded, Creator-Protected Edit/Delete)*
+- `POST /api/doctors/` — Add a new doctor
+- `GET /api/doctors/` — List all doctors (paginated, filter by `?city=`, `?specialization=`, `?search=`)
+- `GET /api/doctors/<id>/` — View one doctor
+- `PUT /api/doctors/<id>/` — Update doctor (creator only)
+- `DELETE /api/doctors/<id>/` — Delete doctor (creator only)
+
+### 4. 🔗 Patient–Doctor Mappings
+- `POST /api/mappings/` — Assign a doctor to a patient (blocks duplicates)
+- `GET /api/mappings/` — List all mappings
+- `GET /api/mappings/<patient_id>/` — List all doctors assigned to one patient
+- `DELETE /api/mappings/<id>/` — Remove a doctor from a patient
+
+---
+
 ## ⚡ Easy Setup Guide
 
 ### 🐳 Option 1: Run with Docker (1 Command)
@@ -168,36 +198,6 @@ This automatically starts PostgreSQL, creates tables, loads **484 doctors**, and
    GEMINI_API_KEY=your_gemini_api_key_here
    ```
    *(Works even without a key using the built-in smart fallback.)*
-
----
-
-## 🔌 API Endpoints
-
-> Add `Authorization: Bearer <access_token>` header on all protected endpoints.
-
-### 1. 🔐 Authentication
-- `POST /api/auth/register/` — Create account (`name`, `email`, `password`)
-- `POST /api/auth/login/` — Sign in and get JWT `access` & `refresh` tokens
-
-### 2. 🧑‍⚕️ Patients *(Only Your Own Patients)*
-- `POST /api/patients/` — Add a new patient
-- `GET /api/patients/` — List your patients (paginated)
-- `GET /api/patients/<id>/` — View one patient
-- `PUT /api/patients/<id>/` — Update patient details
-- `DELETE /api/patients/<id>/` — Delete patient
-
-### 3. 🩺 Doctors *(484 Seeded, Creator-Protected Edit/Delete)*
-- `POST /api/doctors/` — Add a new doctor
-- `GET /api/doctors/` — List all doctors (paginated, filter by `?city=`, `?specialization=`, `?search=`)
-- `GET /api/doctors/<id>/` — View one doctor
-- `PUT /api/doctors/<id>/` — Update doctor (creator only)
-- `DELETE /api/doctors/<id>/` — Delete doctor (creator only)
-
-### 4. 🔗 Patient–Doctor Mappings
-- `POST /api/mappings/` — Assign a doctor to a patient (blocks duplicates)
-- `GET /api/mappings/` — List all mappings
-- `GET /api/mappings/<patient_id>/` — List all doctors assigned to one patient
-- `DELETE /api/mappings/<id>/` — Remove a doctor from a patient
 
 ---
 
