@@ -25,6 +25,7 @@ export default function Layout({
   darkMode,
   onToggleDark,
   onStartTour,
+  tourHighlighted = false,
   isOnline,
   user,
   onOpenAuth,
@@ -56,7 +57,11 @@ export default function Layout({
           <button
             type="button"
             onClick={onStartTour}
-            className="inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold text-[#2582A1] dark:text-[#4EA8C7] hover:bg-[#F2F7FA] dark:hover:bg-[#162130] px-3.5 py-2 rounded-full border border-[#D6E3EC] dark:border-[#243447] transition-colors cursor-pointer"
+            className={`inline-flex items-center gap-1.5 min-h-[40px] text-xs font-semibold px-3.5 py-2 rounded-full border transition-colors cursor-pointer ${
+              tourHighlighted
+                ? "bg-[#2582A1] text-white border-[#2582A1] ring-4 ring-[#2582A1]/30 animate-pulse"
+                : "text-[#2582A1] dark:text-[#4EA8C7] hover:bg-[#F2F7FA] dark:hover:bg-[#162130] border-[#D6E3EC] dark:border-[#243447]"
+            }`}
           >
             <Compass className="w-4 h-4" aria-hidden="true" />
             <span className="hidden sm:inline">Quick Tour</span>

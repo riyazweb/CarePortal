@@ -28,12 +28,22 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const [loadError, setLoadError] = useState("");
   const [doctorQuickSearch, setDoctorQuickSearch] = useState("");
-  const [tourOpen, setTourOpen] = useState(
-    () => !localStorage.getItem("careportal_tour_seen") && window.location.pathname !== "/status"
-  );
+  const [tourOpen, setTourOpen] = useState(false);
+  const [tourHighlighted, setTourHighlighted] = useState(false);
+
+  useEffect(() => {
+    if (localStorage.getItem("careportal_tour_seen") || window.location.pathname === "/status") {
+      return;
+    }
+    const timer = setTimeout(() => {
+      setTourHighlighted(true);
+    }, 5000);
+    return () => clearTimeout(timer);
+  }, []);
 
   function handleCloseTour() {
     localStorage.setItem("careportal_tour_seen", "true");
+    setTourHighlighted(false);
     setTourOpen(false);
   }
 
@@ -142,6 +152,7 @@ export default function App() {
 
   function handleStartTour() {
     setActiveTab("overview");
+    setTourHighlighted(false);
     setTourOpen(true);
   }
 
@@ -152,6 +163,7 @@ export default function App() {
       darkMode={darkMode}
       onToggleDark={() => setDarkMode((d) => !d)}
       onStartTour={handleStartTour}
+      tourHighlighted={tourHighlighted}
       isOnline={isOnline}
       user={auth?.user || null}
       onOpenAuth={(mode) => setAuthModalMode(mode)}

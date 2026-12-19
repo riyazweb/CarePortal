@@ -46,13 +46,20 @@ class HealthcareAPITestSuite(TestCase):
         self.assertIn("access", login.data)
         self.assertIn("refresh", login.data)
 
-        # Weak / common password rejected on register
+        # Weak / common password or fewer than 3 digits rejected on register
         weak = self.client.post(
             self.register_url,
             {"name": "Weak User", "email": "weak@clinic.com", "password": "password123"},
             format="json",
         )
         self.assertEqual(weak.status_code, status.HTTP_400_BAD_REQUEST)
+
+        few_digits = self.client.post(
+            self.register_url,
+            {"name": "Few Digits", "email": "digits@clinic.com", "password": "StrongPassword12!"},
+            format="json",
+        )
+        self.assertEqual(few_digits.status_code, status.HTTP_400_BAD_REQUEST)
 
         # Swagger UI available at /api/docs/
         docs = APIClient().get("/api/docs/")

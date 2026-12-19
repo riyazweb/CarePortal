@@ -38,6 +38,8 @@ class RegisterSerializer(serializers.ModelSerializer):
 
     def validate_password(self, value):
         validate_password(value)
+        if sum(ch.isdigit() for ch in value) < 3:
+            raise serializers.ValidationError("Password must contain at least 3 digits.")
         return value
 
     def create(self, validated_data):

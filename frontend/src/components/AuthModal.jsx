@@ -26,6 +26,10 @@ export default function AuthModal({ initialMode = "login", onClose, onSuccess, a
       setFormError("Password must be at least 8 characters long.");
       return;
     }
+    if (mode === "register" && (password.match(/\d/g) || []).length < 3) {
+      setFormError("Password must contain at least 3 digits.");
+      return;
+    }
 
     setLoading(true);
     try {
