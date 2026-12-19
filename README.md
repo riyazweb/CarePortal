@@ -1,8 +1,10 @@
+
 # 🩺 CarePortal — Healthcare Management System
 
 A simple, secure Healthcare Backend and Web App built with **Django**, **Django REST Framework**, **PostgreSQL**, **JWT**, and **React + Tailwind CSS**.
 
 ---
+<img width="1898" height="862" alt="Recording2026-12-19191442-ezgif com-optimize (1)" src="https://github.com/user-attachments/assets/e2246239-8807-430d-80ad-15ac92c5917b" />
 
 ## 📸 Screenshots (Status & API Docs)
 
@@ -40,7 +42,8 @@ A simple, secure Healthcare Backend and Web App built with **Django**, **Django 
 
 | 🏠 Home Dashboard | 🧑‍⚕️ Patients Management |
 | :---: | :---: |
-| <img width="100%" alt="Home Dashboard" src="https://github.com/user-attachments/assets/d78d9c9e-89a4-4d94-a53e-c01c43c2140f" /> | <img width="100%" alt="Patients Management" src="https://github.com/user-attachments/assets/38318cee-5547-47c9-b56e-0701123d783b" /> |
+| <img width="1895" height="861" alt="image" src="https://github.com/user-attachments/assets/d960c3fc-7250-431f-befd-32b0cb29aa8f" />
+ | <img width="100%" alt="Patients Management" src="https://github.com/user-attachments/assets/38318cee-5547-47c9-b56e-0701123d783b" /> |
 
 | 🩺 Doctors Roster (484+ Specialists) | 🔗 Patient–Doctor Mappings |
 | :---: | :---: |
