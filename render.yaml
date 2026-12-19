@@ -38,7 +38,4 @@ services:
         destination: /index.html
     envVars:
       - key: VITE_API_BASE_URL
-        fromService:
-          type: web
-          name: careportal-api
-          property: host
+        value: "https://careportal-api-5nzu.onrender.com"
