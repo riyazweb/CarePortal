@@ -38,20 +38,17 @@ A simple, secure Healthcare Backend and Web App built with **Django**, **Django 
 
 ## 📱 App Pages Preview
 
-### 🏠 Home Dashboard
-<img width="100%" alt="Home Dashboard" src="https://github.com/user-attachments/assets/d78d9c9e-89a4-4d94-a53e-c01c43c2140f" />
+| 🏠 Home Dashboard | 🧑‍⚕️ Patients Management |
+| :---: | :---: |
+| <img width="100%" alt="Home Dashboard" src="https://github.com/user-attachments/assets/d78d9c9e-89a4-4d94-a53e-c01c43c2140f" /> | <img width="100%" alt="Patients Management" src="https://github.com/user-attachments/assets/38318cee-5547-47c9-b56e-0701123d783b" /> |
 
-### 🧑‍⚕️ Patients Management
-<img width="100%" alt="Patients Management" src="https://github.com/user-attachments/assets/38318cee-5547-47c9-b56e-0701123d783b" />
+| 🩺 Doctors Roster (484+ Specialists) | 🔗 Patient–Doctor Mappings |
+| :---: | :---: |
+| <img width="100%" alt="Doctors Roster" src="https://github.com/user-attachments/assets/d4c82153-023c-4400-adb0-cad6bfdd0cc7" /> | <img width="100%" alt="Patient-Doctor Mappings" src="https://github.com/user-attachments/assets/f54914a8-2346-41d7-a05b-a4dc7041c09b" /> |
 
-### 🩺 Doctors Roster (484+ Specialists)
-<img width="100%" alt="Doctors Roster" src="https://github.com/user-attachments/assets/d4c82153-023c-4400-adb0-cad6bfdd0cc7" />
-
-### 🔗 Patient–Doctor Mappings
-<img width="100%" alt="Patient-Doctor Mappings" src="https://github.com/user-attachments/assets/f54914a8-2346-41d7-a05b-a4dc7041c09b" />
-
-### 💬 Clinical Triage & Chat Assistant
-<img width="100%" alt="Clinical Triage Assistant" src="https://github.com/user-attachments/assets/a63f1038-4ef1-4a1f-9d75-d9c2bebc7013" />
+| 💬 Clinical Triage & Chat Assistant |
+| :---: |
+| <img width="60%" alt="Clinical Triage Assistant" src="https://github.com/user-attachments/assets/a63f1038-4ef1-4a1f-9d75-d9c2bebc7013" /> |
 
 ---
 
