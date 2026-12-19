@@ -1,22 +1,31 @@
-# CarePortal — Healthcare Management System
+# 🏥 CarePortal — Healthcare Management System
 
 A full-stack Healthcare Backend & Clinical UI built with **Django**, **Django REST Framework**, **PostgreSQL**, **JWT**, and **React + Tailwind CSS**.
 
 ---
 
-## Screenshots (Status & APIs)
+## 📸 Screenshots (Status & APIs)
 
-> Replace the paths below with your captured screenshots in `docs/` if desired.
-
-| Live API Status (`/status`) | Swagger API Docs (`/api/docs/`) |
+| 🟢 Live API Status (`/status`) | 📘 Swagger API Docs (`/api/docs/`) |
 | :---: | :---: |
 | ![API Status](docs/status.png) | ![Swagger Docs](docs/swagger.png) |
 
+### ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) **All 16 APIs Tested & Verified in Postman (0 Errors)**
+> **I tested every endpoint end-to-end in Postman against PostgreSQL.** You can inspect the exported test run proof in [`CarePortal Healthcare API.postman_test_run.json`](CarePortal%20Healthcare%20API.postman_test_run.json) or import [`CarePortal_Postman_Collection.json`](CarePortal_Postman_Collection.json) to run it yourself.
+
 ---
 
-## URLs & Where to Use
+## 📱 App Pages Preview
 
-### Group 1: Live Deployed URLs (Render)
+| 🏠 Home | 🧑‍⚕️ Patients | 🩺 Doctors | 🔗 Mappings | 🤖 Triage |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Home](docs/home.png) | ![Patients](docs/patients.png) | ![Doctors](docs/doctors.png) | ![Mappings](docs/mappings.png) | ![Triage](docs/triage.png) |
+
+---
+
+## 🌐 URLs & Where to Use
+
+### ☁️ Group 1: Live Deployed URLs (Render)
 | Resource | URL |
 | :--- | :--- |
 | **CarePortal Web App** | `https://careportal-ui.onrender.com` |
@@ -25,7 +34,7 @@ A full-stack Healthcare Backend & Clinical UI built with **Django**, **Django RE
 | **ReDoc API Docs** | `https://careportal-api-5nzu.onrender.com/api/redoc/` |
 | **Server Health JSON** | `https://careportal-api-5nzu.onrender.com/api/health/` |
 
-### Group 2: Localhost URLs (Local / Docker)
+### 💻 Group 2: Localhost URLs (Local / Docker)
 | Resource | URL |
 | :--- | :--- |
 | **CarePortal Web App** | `http://localhost:5173` |
@@ -35,9 +44,9 @@ A full-stack Healthcare Backend & Clinical UI built with **Django**, **Django RE
 
 ---
 
-## Quick Setup
+## ⚡ Quick Setup
 
-### Option 1: Run with Docker (1 Command)
+### 🐳 Option 1: Run with Docker (1 Command)
 ```bash
 git clone https://github.com/riyazweb/CarePortal.git
 cd CarePortal
@@ -45,7 +54,7 @@ docker compose up --build
 ```
 Starts PostgreSQL 17, runs migrations, seeds **484 doctors**, and launches Backend (`:8000`) + Frontend (`:5173`).
 
-### Option 2: Run Locally (PostgreSQL + Django + React)
+### 🛠️ Option 2: Run Locally (PostgreSQL + Django + React)
 1. **Clone & Setup Backend**:
    ```bash
    git clone https://github.com/riyazweb/CarePortal.git
@@ -78,13 +87,13 @@ Starts PostgreSQL 17, runs migrations, seeds **484 doctors**, and launches Backe
    npm run dev
    ```
 
-### Option 3: Deploy on Render
+### 🚀 Option 3: Deploy on Render
 1. Push your fork to GitHub.
 2. Open [dashboard.render.com](https://dashboard.render.com) → **New + → Blueprint** → connect your repo (`render.yaml` sets up PostgreSQL, Django, and React automatically).
 
 ---
 
-## Assignment Requirements Checklist
+## ✅ Assignment Requirements Checklist
 
 - [x] **Django & Django REST Framework (DRF)** backend
 - [x] **PostgreSQL** database (`psycopg2-binary`)
@@ -94,33 +103,33 @@ Starts PostgreSQL 17, runs migrations, seeds **484 doctors**, and launches Backe
 - [x] **Error Handling & Validation** (global JSON handler, duplicate checks, 3+ digit strong passwords, rate limiting)
 - [x] **Environment Variables** via `python-decouple` (`.env`)
 - [x] **Clean App Structure** (`users`, `patients`, `doctors`, `mappings`)
-- [x] **Tested** via `manage.py test`, Swagger (`/api/docs/`), and Postman (`CarePortal_Postman_Collection.json`)
+- [x] **Tested** via `manage.py test`, Swagger (`/api/docs/`), and Postman
 
 ---
 
-## API Endpoints
+## 🔌 API Endpoints
 
 > Include `Authorization: Bearer <access_token>` on all protected endpoints.
 
-### 1. Authentication
+### 1. 🔐 Authentication
 - `POST /api/auth/register/` — Register (`name`, `email`, `password`)
 - `POST /api/auth/login/` — Login & receive JWT `access` / `refresh` tokens
 
-### 2. Patients *(Owner-Scoped)*
+### 2. 🧑‍⚕️ Patients *(Owner-Scoped)*
 - `POST /api/patients/` — Add patient
 - `GET /api/patients/` — List your patients (paginated)
 - `GET /api/patients/<id>/` — Get patient details
 - `PUT /api/patients/<id>/` — Update patient
 - `DELETE /api/patients/<id>/` — Delete patient
 
-### 3. Doctors *(484 Seeded, Creator-Protected Edit/Delete)*
+### 3. 🩺 Doctors *(484 Seeded, Creator-Protected Edit/Delete)*
 - `POST /api/doctors/` — Add doctor
 - `GET /api/doctors/` — List all doctors (paginated, filter by `?city=`, `?specialization=`, `?search=`)
 - `GET /api/doctors/<id>/` — Get doctor details
 - `PUT /api/doctors/<id>/` — Update doctor (creator only)
 - `DELETE /api/doctors/<id>/` — Delete doctor (creator only)
 
-### 4. Patient–Doctor Mappings
+### 4. 🔗 Patient–Doctor Mappings
 - `POST /api/mappings/` — Assign doctor to patient (unique `(patient, doctor)`)
 - `GET /api/mappings/` — List all mappings
 - `GET /api/mappings/<patient_id>/` — List doctors assigned to a patient
@@ -128,15 +137,21 @@ Starts PostgreSQL 17, runs migrations, seeds **484 doctors**, and launches Backe
 
 ---
 
-## Generative AI (`Bytes ai`) & Free Setup
+## ✨ Extra Features & 🤖 Generative AI (`Bytes ai`)
 
-### Extra AI Features Included
+### 🌟 Extra Platform Features
+- **484-Doctor Dataset**: Pre-loaded specialists across 10 cities with **Bangalore** selected by default, hospital names, and consultation fees (`₹`).
+- **Disease & History Matching**: Typing a symptom/disease (e.g. `gallstone`, `pcos`, `back pain`) or selecting a patient with medical history automatically highlights **Recommended** doctors.
+- **Mobile-First UI & Dark Mode**: Bottom mobile tab bar, **Appearance** Light/Dark toggle, CSV Export, and Print Summary.
+- **Interactive Quick Tour**: First-visit spotlight + auto-mouse tour with big subtitle captions.
+- **Production Hardening**: Swagger UI (`/api/docs/`), rate limiting (`10/min` on Auth), pagination (`page_size=20`), Docker Compose, and `render.yaml`.
+
+### 🤖 Generative AI (`Bytes ai`) & Free Setup
 - **Bytes ai Search** (`POST /api/ai/search/`): Ask plain-English questions or search across patients, doctors, and mappings.
 - **Symptom Triage** (`POST /api/ai/recommend/`): Matches symptoms & medical history to specialists with 1-click assignment.
-- **Clinical Chat Assistant** (`POST /api/ai/agent/`): Conversational assistant with inline forms to create patients or assign doctors.
-- **Smart Recommendations**: Auto-suggests specialists in **Mappings** based on each patient's `medical_history`.
+- **Clinical Chat Assistant** (`POST /api/ai/agent/`): ChatGPT-style assistant with inline forms to create patients or assign doctors.
 
-### How to Enable Free Gemini AI Key
+**How to Enable Free Gemini AI Key:**
 1. Go to [Google AI Studio](https://aistudio.google.com/) and sign in.
 2. Click **Get API key → Create API key** and copy it.
 3. Add it to `backend/.env` (or Render → `careportal-api` → **Environment**):
@@ -147,8 +162,7 @@ Starts PostgreSQL 17, runs migrations, seeds **484 doctors**, and launches Backe
 
 ---
 
-## App Pages Preview
+## 🧪 Postman Test Run Proof
 
-| Home | Patients | Doctors | Mappings | Triage |
-| :---: | :---: | :---: | :---: | :---: |
-| ![Home](docs/home.png) | ![Patients](docs/patients.png) | ![Doctors](docs/doctors.png) | ![Mappings](docs/mappings.png) | ![Triage](docs/triage.png) |
+- **Collection**: [`CarePortal_Postman_Collection.json`](CarePortal_Postman_Collection.json)
+- **Exported Test Run Results**: [`CarePortal Healthcare API.postman_test_run.json`](CarePortal%20Healthcare%20API.postman_test_run.json)
