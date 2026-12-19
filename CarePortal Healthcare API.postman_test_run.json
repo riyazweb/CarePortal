@@ -1,0 +1,648 @@
+{
+	"id": "b3a74048-6f3e-4ce6-ba81-52ec2ebf7650",
+	"name": "CarePortal Healthcare API",
+	"timestamp": "2026-12-19T11:47:09.936Z",
+	"collection_id": "60964628-022435a9-e9f0-4578-8bd6-b180bf6a9957",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 21,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-12-19T11:47:04.393Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "1ca0b004-4c4e-4488-bac6-cd47b81d8b36",
+			"name": "Register User",
+			"url": "http://127.0.0.1:8000/api/auth/register/",
+			"time": 738,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status is 201": true
+			},
+			"testPassFailCounts": {
+				"Status is 201": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				738
+			],
+			"allTests": [
+				{
+					"Status is 201": true
+				}
+			]
+		},
+		{
+			"id": "e28c473c-a2ef-4344-9bbd-84ce34522e35",
+			"name": "Login User (Get JWT)",
+			"url": "http://127.0.0.1:8000/api/auth/login/",
+			"time": 688,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status is 200": true,
+				"Has access token": true
+			},
+			"testPassFailCounts": {
+				"Status is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Has access token": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				688
+			],
+			"allTests": [
+				{
+					"Status is 200": true,
+					"Has access token": true
+				}
+			]
+		},
+		{
+			"id": "7e752e0a-1be5-4b74-aceb-69fba0511cd4",
+			"name": "Create Patient",
+			"url": "http://127.0.0.1:8000/api/patients/",
+			"time": 58,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status is 201": true
+			},
+			"testPassFailCounts": {
+				"Status is 201": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				58
+			],
+			"allTests": [
+				{
+					"Status is 201": true
+				}
+			]
+		},
+		{
+			"id": "1c9278a1-7e43-4341-ba26-b619e33ac0f7",
+			"name": "List My Patients",
+			"url": "http://127.0.0.1:8000/api/patients/",
+			"time": 61,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status is 200": true
+			},
+			"testPassFailCounts": {
+				"Status is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				61
+			],
+			"allTests": [
+				{
+					"Status is 200": true
+				}
+			]
+		},
+		{
+			"id": "fc47ed5c-8924-4eac-bf65-82b99b10fe64",
+			"name": "Get Patient by ID",
+			"url": "http://127.0.0.1:8000/api/patients/7/",
+			"time": 101,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status is 200": true
+			},
+			"testPassFailCounts": {
+				"Status is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				101
+			],
+			"allTests": [
+				{
+					"Status is 200": true
+				}
+			]
+		},
+		{
+			"id": "16955bc4-c57f-483e-be56-31dc3675257b",
+			"name": "Update Patient",
+			"url": "http://127.0.0.1:8000/api/patients/7/",
+			"time": 78,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status is 200": true
+			},
+			"testPassFailCounts": {
+				"Status is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				78
+			],
+			"allTests": [
+				{
+					"Status is 200": true
+				}
+			]
+		},
+		{
+			"id": "3c82389a-d089-4821-9ad6-4ced500452ee",
+			"name": "Create Doctor",
+			"url": "http://127.0.0.1:8000/api/doctors/",
+			"time": 75,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status is 201": true
+			},
+			"testPassFailCounts": {
+				"Status is 201": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				75
+			],
+			"allTests": [
+				{
+					"Status is 201": true
+				}
+			]
+		},
+		{
+			"id": "c85430c4-2395-466b-8c21-c179e21fb91b",
+			"name": "List All Doctors",
+			"url": "http://127.0.0.1:8000/api/doctors/",
+			"time": 90,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status is 200": true
+			},
+			"testPassFailCounts": {
+				"Status is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				90
+			],
+			"allTests": [
+				{
+					"Status is 200": true
+				}
+			]
+		},
+		{
+			"id": "721a503d-b8af-4ed5-a350-28430f1889a8",
+			"name": "Get Doctor by ID",
+			"url": "http://127.0.0.1:8000/api/doctors/490/",
+			"time": 74,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status is 200": true
+			},
+			"testPassFailCounts": {
+				"Status is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				74
+			],
+			"allTests": [
+				{
+					"Status is 200": true
+				}
+			]
+		},
+		{
+			"id": "83ff6f3b-57a9-4a04-b6bb-506ab5825cca",
+			"name": "Update Doctor",
+			"url": "http://127.0.0.1:8000/api/doctors/490/",
+			"time": 82,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status is 200": true
+			},
+			"testPassFailCounts": {
+				"Status is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				82
+			],
+			"allTests": [
+				{
+					"Status is 200": true
+				}
+			]
+		},
+		{
+			"id": "5d1c90a3-0e9e-4a12-8578-8723815ec69a",
+			"name": "Assign Doctor to Patient",
+			"url": "http://127.0.0.1:8000/api/mappings/",
+			"time": 83,
+			"responseCode": {
+				"code": 201,
+				"name": "Created"
+			},
+			"tests": {
+				"Status is 201": true
+			},
+			"testPassFailCounts": {
+				"Status is 201": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				83
+			],
+			"allTests": [
+				{
+					"Status is 201": true
+				}
+			]
+		},
+		{
+			"id": "89db9417-ef98-42c2-8c7a-9a84aa2f5bd6",
+			"name": "List All Mappings",
+			"url": "http://127.0.0.1:8000/api/mappings/",
+			"time": 87,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status is 200": true
+			},
+			"testPassFailCounts": {
+				"Status is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				87
+			],
+			"allTests": [
+				{
+					"Status is 200": true
+				}
+			]
+		},
+		{
+			"id": "bb9e7db2-c24e-4b9b-b98b-72d6506ecd62",
+			"name": "Get Doctors for Patient",
+			"url": "http://127.0.0.1:8000/api/mappings/7/",
+			"time": 190,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status is 200": true
+			},
+			"testPassFailCounts": {
+				"Status is 200": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				190
+			],
+			"allTests": [
+				{
+					"Status is 200": true
+				}
+			]
+		},
+		{
+			"id": "1c29a51e-c51b-4449-ae0d-2bdf8f80bf37",
+			"name": "Delete Mapping",
+			"url": "http://127.0.0.1:8000/api/mappings/6/",
+			"time": 58,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {
+				"Status is 200 or 204": true
+			},
+			"testPassFailCounts": {
+				"Status is 200 or 204": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				58
+			],
+			"allTests": [
+				{
+					"Status is 200 or 204": true
+				}
+			]
+		},
+		{
+			"id": "a5803dff-936d-4407-a24a-785a40f4a977",
+			"name": "Delete Doctor",
+			"url": "http://127.0.0.1:8000/api/doctors/490/",
+			"time": 76,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {
+				"Status is 200 or 204": true
+			},
+			"testPassFailCounts": {
+				"Status is 200 or 204": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				76
+			],
+			"allTests": [
+				{
+					"Status is 200 or 204": true
+				}
+			]
+		},
+		{
+			"id": "f1926033-8617-4b6f-bd23-37fed7316ddc",
+			"name": "Delete Patient",
+			"url": "http://127.0.0.1:8000/api/patients/7/",
+			"time": 68,
+			"responseCode": {
+				"code": 204,
+				"name": "No Content"
+			},
+			"tests": {
+				"Status is 200 or 204": true
+			},
+			"testPassFailCounts": {
+				"Status is 200 or 204": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				68
+			],
+			"allTests": [
+				{
+					"Status is 200 or 204": true
+				}
+			]
+		},
+		{
+			"id": "943b9cbb-3efb-4117-8040-1371ecd74ee7",
+			"name": "Register duplicate email",
+			"url": "http://127.0.0.1:8000/api/auth/register/",
+			"time": 60,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"Status is 400": true
+			},
+			"testPassFailCounts": {
+				"Status is 400": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				60
+			],
+			"allTests": [
+				{
+					"Status is 400": true
+				}
+			]
+		},
+		{
+			"id": "7d6948f4-5319-4f40-9ee3-62a25974065e",
+			"name": "Login wrong password",
+			"url": "http://127.0.0.1:8000/api/auth/login/",
+			"time": 691,
+			"responseCode": {
+				"code": 400,
+				"name": "Bad Request"
+			},
+			"tests": {
+				"Status is 401 or 400": true
+			},
+			"testPassFailCounts": {
+				"Status is 401 or 400": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				691
+			],
+			"allTests": [
+				{
+					"Status is 401 or 400": true
+				}
+			]
+		},
+		{
+			"id": "0157fdfe-446d-4630-aba2-6d1fa3918a54",
+			"name": "Patients without token",
+			"url": "http://127.0.0.1:8000/api/patients/",
+			"time": 4,
+			"responseCode": {
+				"code": 401,
+				"name": "Unauthorized"
+			},
+			"tests": {
+				"Status is 401": true
+			},
+			"testPassFailCounts": {
+				"Status is 401": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				4
+			],
+			"allTests": [
+				{
+					"Status is 401": true
+				}
+			]
+		},
+		{
+			"id": "993d0bbc-adf7-4c9f-807b-18b391593045",
+			"name": "Get non-existent patient",
+			"url": "http://127.0.0.1:8000/api/patients/999999/",
+			"time": 166,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Status is 404": true
+			},
+			"testPassFailCounts": {
+				"Status is 404": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				166
+			],
+			"allTests": [
+				{
+					"Status is 404": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 3528,
+	"collection": {
+		"requests": [
+			{
+				"id": "1ca0b004-4c4e-4488-bac6-cd47b81d8b36",
+				"method": "POST"
+			},
+			{
+				"id": "e28c473c-a2ef-4344-9bbd-84ce34522e35",
+				"method": "POST"
+			},
+			{
+				"id": "7e752e0a-1be5-4b74-aceb-69fba0511cd4",
+				"method": "POST"
+			},
+			{
+				"id": "1c9278a1-7e43-4341-ba26-b619e33ac0f7",
+				"method": "GET"
+			},
+			{
+				"id": "fc47ed5c-8924-4eac-bf65-82b99b10fe64",
+				"method": "GET"
+			},
+			{
+				"id": "16955bc4-c57f-483e-be56-31dc3675257b",
+				"method": "PUT"
+			},
+			{
+				"id": "3c82389a-d089-4821-9ad6-4ced500452ee",
+				"method": "POST"
+			},
+			{
+				"id": "c85430c4-2395-466b-8c21-c179e21fb91b",
+				"method": "GET"
+			},
+			{
+				"id": "721a503d-b8af-4ed5-a350-28430f1889a8",
+				"method": "GET"
+			},
+			{
+				"id": "83ff6f3b-57a9-4a04-b6bb-506ab5825cca",
+				"method": "PUT"
+			},
+			{
+				"id": "5d1c90a3-0e9e-4a12-8578-8723815ec69a",
+				"method": "POST"
+			},
+			{
+				"id": "89db9417-ef98-42c2-8c7a-9a84aa2f5bd6",
+				"method": "GET"
+			},
+			{
+				"id": "bb9e7db2-c24e-4b9b-b98b-72d6506ecd62",
+				"method": "GET"
+			},
+			{
+				"id": "1c29a51e-c51b-4449-ae0d-2bdf8f80bf37",
+				"method": "DELETE"
+			},
+			{
+				"id": "a5803dff-936d-4407-a24a-785a40f4a977",
+				"method": "DELETE"
+			},
+			{
+				"id": "f1926033-8617-4b6f-bd23-37fed7316ddc",
+				"method": "DELETE"
+			},
+			{
+				"id": "943b9cbb-3efb-4117-8040-1371ecd74ee7",
+				"method": "POST"
+			},
+			{
+				"id": "7d6948f4-5319-4f40-9ee3-62a25974065e",
+				"method": "POST"
+			},
+			{
+				"id": "0157fdfe-446d-4630-aba2-6d1fa3918a54",
+				"method": "GET"
+			},
+			{
+				"id": "993d0bbc-adf7-4c9f-807b-18b391593045",
+				"method": "GET"
+			}
+		]
+	}
+}
