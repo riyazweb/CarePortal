@@ -10,9 +10,15 @@ A simple, secure Healthcare Backend and Web App built with **Django**, **Django 
 
 ## 📸 Screenshots (Status & API Docs)
 
-| 🟢 Live API Status (`/status`) | 📘 Swagger API Docs (`/api/docs/`) |
-| :---: | :---: |
-| <img width="100%" alt="Live API Status" src="https://github.com/user-attachments/assets/3fa4f495-da7d-4b48-b14a-04fe5c6aeba3" /> | <img width="100%" alt="Swagger API Docs" src="https://github.com/user-attachments/assets/135f65a0-a4c3-4735-9da1-5ba3a8137005" /> |
+### 🟢 Live API Status (`/status`)
+<p align="center">
+  <img width="720" alt="Live API Status" src="https://github.com/user-attachments/assets/3fa4f495-da7d-4b48-b14a-04fe5c6aeba3" />
+</p>
+
+### 📘 Swagger API Docs (`/api/docs/`)
+<p align="center">
+  <img width="720" alt="Swagger API Docs" src="https://github.com/user-attachments/assets/135f65a0-a4c3-4735-9da1-5ba3a8137005" />
+</p>
 
 ### ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) **All 16 APIs Tested & Passed in Postman (0 Errors)**
 > **Every API endpoint was tested and verified in Postman with PostgreSQL.**  
