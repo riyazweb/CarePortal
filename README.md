@@ -1,18 +1,18 @@
-<h1><img src="frontend/public/images/favicon.svg" width="32" height="32" align="absmiddle" alt="CarePortal" /> CarePortal — Healthcare Management System</h1>
+<h1><img src="frontend/public/images/favicon.svg" width="26" height="26" alt="CarePortal" /> CarePortal — Healthcare Management System</h1>
 
 A simple, secure Healthcare Backend and Web App built with **Django**, **Django REST Framework**, **PostgreSQL**, **JWT**, and **React + Tailwind CSS**.
 
 ---
 
-<img width="100%" alt="CarePortal Demo" src="https://github.com/user-attachments/assets/e2246239-8807-430d-80ad-15ac92c5917b" />
+<p align="center">
+  <img width="720" alt="CarePortal Demo" src="https://github.com/user-attachments/assets/e2246239-8807-430d-80ad-15ac92c5917b" />
+</p>
 
 ## 📸 Screenshots (Status & API Docs)
 
-### 🟢 Live API Status (`/status`)
-<img width="100%" alt="Live API Status" src="https://github.com/user-attachments/assets/3fa4f495-da7d-4b48-b14a-04fe5c6aeba3" />
-
-### 📘 Swagger API Docs (`/api/docs/`)
-<img width="100%" alt="Swagger API Docs" src="https://github.com/user-attachments/assets/135f65a0-a4c3-4735-9da1-5ba3a8137005" />
+| 🟢 Live API Status (`/status`) | 📘 Swagger API Docs (`/api/docs/`) |
+| :---: | :---: |
+| <img width="100%" alt="Live API Status" src="https://github.com/user-attachments/assets/3fa4f495-da7d-4b48-b14a-04fe5c6aeba3" /> | <img width="100%" alt="Swagger API Docs" src="https://github.com/user-attachments/assets/135f65a0-a4c3-4735-9da1-5ba3a8137005" /> |
 
 ### ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) **All 16 APIs Tested & Passed in Postman (0 Errors)**
 > **Every API endpoint was tested and verified in Postman with PostgreSQL.**  
