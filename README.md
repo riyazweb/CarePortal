@@ -1,4 +1,4 @@
-# <img src="frontend/public/images/favicon.svg" width="36" align="center" alt="CarePortal" /> CarePortal — Healthcare Management System
+<h1><img src="frontend/public/images/favicon.svg" width="32" height="32" align="absmiddle" alt="CarePortal" /> CarePortal — Healthcare Management System</h1>
 
 A simple, secure Healthcare Backend and Web App built with **Django**, **Django REST Framework**, **PostgreSQL**, **JWT**, and **React + Tailwind CSS**.
 
