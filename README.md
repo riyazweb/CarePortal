@@ -8,7 +8,9 @@ A simple, secure Healthcare Backend and Web App built with **Django**, **Django 
 
 | 🟢 Live API Status (`/status`) | 📘 Swagger API Docs (`/api/docs/`) |
 | :---: | :---: |
-| ![API Status](docs/status.png) | ![Swagger Docs](docs/swagger.png) |
+| ![API Status](docs/status.png)<img width="1902" height="1013" alt="image" src="https://github.com/user-attachments/assets/3fa4f495-da7d-4b48-b14a-04fe5c6aeba3" />
+ | ![Swagger Docs](docs/swagger.png) |<img width="1902" height="1015" alt="image" src="https://github.com/user-attachments/assets/135f65a0-a4c3-4735-9da1-5ba3a8137005" />
+
 
 ### ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) **All 16 APIs Tested & Passed in Postman (0 Errors)**
 > **Every API endpoint was tested and verified in Postman with PostgreSQL.**  
@@ -37,7 +39,12 @@ A simple, secure Healthcare Backend and Web App built with **Django**, **Django 
 
 | 🏠 Home | 🧑‍⚕️ Patients | 🩺 Doctors | 🔗 Mappings | 💬 Triage |
 | :---: | :---: | :---: | :---: | :---: |
-| ![Home](docs/home.png) | ![Patients](docs/patients.png) | ![Doctors](docs/doctors.png) | ![Mappings](docs/mappings.png) | ![Triage](docs/triage.png) |
+| ![Home](docs/home.png)<img width="1900" height="861" alt="image" src="https://github.com/user-attachments/assets/d78d9c9e-89a4-4d94-a53e-c01c43c2140f" />
+ | ![Patients](docs/patients.png) <img width="1901" height="868" alt="image" src="https://github.com/user-attachments/assets/38318cee-5547-47c9-b56e-0701123d783b" />| ![Doctors](docs/doctors.png)<img width="1900" height="862" alt="image" src="https://github.com/user-attachments/assets/d4c82153-023c-4400-adb0-cad6bfdd0cc7" />
+
+ | ![Mappings](docs/mappings.png)<img width="1897" height="865" alt="image" src="https://github.com/user-attachments/assets/f54914a8-2346-41d7-a05b-a4dc7041c09b" />
+ | ![Triage](docs/triage.png)<img width="1897" height="863" alt="image" src="https://github.com/user-attachments/assets/a63f1038-4ef1-4a1f-9d75-d9c2bebc7013" />
+ |
 
 ---
 
