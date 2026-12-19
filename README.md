@@ -1,10 +1,10 @@
-
-# 🩺 CarePortal — Healthcare Management System
+# <img src="frontend/public/images/favicon.svg" width="36" align="center" alt="CarePortal" /> CarePortal — Healthcare Management System
 
 A simple, secure Healthcare Backend and Web App built with **Django**, **Django REST Framework**, **PostgreSQL**, **JWT**, and **React + Tailwind CSS**.
 
 ---
-<img width="1898" height="862" alt="Recording2026-12-19191442-ezgif com-optimize (1)" src="https://github.com/user-attachments/assets/e2246239-8807-430d-80ad-15ac92c5917b" />
+
+<img width="100%" alt="CarePortal Demo" src="https://github.com/user-attachments/assets/e2246239-8807-430d-80ad-15ac92c5917b" />
 
 ## 📸 Screenshots (Status & API Docs)
 
@@ -14,7 +14,6 @@ A simple, secure Healthcare Backend and Web App built with **Django**, **Django 
 ### 📘 Swagger API Docs (`/api/docs/`)
 <img width="100%" alt="Swagger API Docs" src="https://github.com/user-attachments/assets/135f65a0-a4c3-4735-9da1-5ba3a8137005" />
 
-
 ### ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) **All 16 APIs Tested & Passed in Postman (0 Errors)**
 > **Every API endpoint was tested and verified in Postman with PostgreSQL.**  
 > View the saved test report in [`CarePortal Healthcare API.postman_test_run.json`](CarePortal%20Healthcare%20API.postman_test_run.json) or import [`CarePortal_Postman_Collection.json`](CarePortal_Postman_Collection.json).
@@ -23,35 +22,20 @@ A simple, secure Healthcare Backend and Web App built with **Django**, **Django 
 
 ## 🧰 Tech Stack & Tools Used
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-
----
-
-## 📱 App Pages Preview
-
-| 🏠 Home Dashboard | 🧑‍⚕️ Patients Management |
-| :---: | :---: |
-| <img width="1895" height="861" alt="image" src="https://github.com/user-attachments/assets/d960c3fc-7250-431f-befd-32b0cb29aa8f" />
- | <img width="100%" alt="Patients Management" src="https://github.com/user-attachments/assets/38318cee-5547-47c9-b56e-0701123d783b" /> |
-
-| 🩺 Doctors Roster (484+ Specialists) | 🔗 Patient–Doctor Mappings |
-| :---: | :---: |
-| <img width="100%" alt="Doctors Roster" src="https://github.com/user-attachments/assets/d4c82153-023c-4400-adb0-cad6bfdd0cc7" /> | <img width="100%" alt="Patient-Doctor Mappings" src="https://github.com/user-attachments/assets/f54914a8-2346-41d7-a05b-a4dc7041c09b" /> |
-
-| 💬 Clinical Triage & Chat Assistant |
-| :---: |
-| <img width="60%" alt="Clinical Triage Assistant" src="https://github.com/user-attachments/assets/a63f1038-4ef1-4a1f-9d75-d9c2bebc7013" /> |
+<p align="left">
+  <img height="36" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img height="36" alt="Django" src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
+  <img height="36" alt="DRF" src="https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white" />
+  <img height="36" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img height="36" alt="JWT" src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img height="36" alt="Swagger" src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+  <img height="36" alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img height="36" alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img height="36" alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img height="36" alt="Gemini AI" src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img height="36" alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img height="36" alt="Render" src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+</p>
 
 ---
 
@@ -73,6 +57,22 @@ A simple, secure Healthcare Backend and Web App built with **Django**, **Django 
 | **Live API Status Page** | `http://localhost:5173/status` |
 | **Swagger API Docs** | `http://127.0.0.1:8000/api/docs/` |
 | **Server Health JSON** | `http://127.0.0.1:8000/api/health/` |
+
+---
+
+## 📱 App Pages Preview
+
+| 🏠 Home Dashboard | 🧑‍⚕️ Patients Management |
+| :---: | :---: |
+| <img width="100%" alt="Home Dashboard" src="https://github.com/user-attachments/assets/d960c3fc-7250-431f-befd-32b0cb29aa8f" /> | <img width="100%" alt="Patients Management" src="https://github.com/user-attachments/assets/38318cee-5547-47c9-b56e-0701123d783b" /> |
+
+| 🩺 Doctors Roster (484+ Specialists) | 🔗 Patient–Doctor Mappings |
+| :---: | :---: |
+| <img width="100%" alt="Doctors Roster" src="https://github.com/user-attachments/assets/d4c82153-023c-4400-adb0-cad6bfdd0cc7" /> | <img width="100%" alt="Patient-Doctor Mappings" src="https://github.com/user-attachments/assets/f54914a8-2346-41d7-a05b-a4dc7041c09b" /> |
+
+| 💬 Clinical Triage & Chat Assistant |
+| :---: |
+| <img width="60%" alt="Clinical Triage Assistant" src="https://github.com/user-attachments/assets/a63f1038-4ef1-4a1f-9d75-d9c2bebc7013" /> |
 
 ---
 
